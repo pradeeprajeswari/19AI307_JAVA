@@ -1,74 +1,73 @@
-# Ex.No:4(E)  PARAMETERIZED CONSTRUCTOR
+# Ex.No:5(A)  DATA HIDING AND ENCAPSULATION
 ## AIM:
-To write a parameterized constructor in the Employee class that initializes name and designation, and then call getter methods in the main() method of another class (Sample) to display the values.
+To Create a java program to display name and location of the employee and use the encapsulation concepts
 
 ## ALGORITHM :
+1.  Start the program
+2.	Define class `Employee`:
+-	a) Declare two private `String` variables: `name1` and `name2`
+-	b) Define `setname(String n1)` method to set `name1` to `n1`
+-	c) Define `setname2(String n2)` method to set `name2` to `n2`
+-	d) Define `get1()` method to return `name1`
+-	e) Define `get2()` method to return `name2`
+3.	Define `Main` class with `main` method:
+-	a) Create `Scanner` object `sc` for input
+-	b) Read `name1` and `name2` from user input
+-	c) Create ` Employee ` object `hl`
+-	d) Use `hl.setname(name1)` and `hl.setname2(name2)` to set the names
+-	e) Print the values of `hl.get1()` and `hl.get2()`
+4.	End
 
-	1.	Start the program.
-2.	Define a class Employee:
-    a.	  Declare two private string variables: name and designation.
-3.	Create a parameterized constructor in Employee:
-4.	Accept two parameters: name and designation.
-5.	Assign the parameters to the class fields.
-6.	Define two getter methods in the Employee class:
-     a.	getName() – returns the value of name.
-     b.	getDesg() – returns the value of designation.
-7.	Create another class Sample with the main method.
-8.	Inside the main method:
-     a.	Create an object of Employee using the constructor and pass "John" and "Asst.Manager" as arguments.
-     b.	Call getName() and store the result in a variable empName.
-     c.	Call getDesg() and store the result in a variable empDesg.
-9.	Print the values of empName and empDesg.
-10.	End the program
+
+
 
 
 ## PROGRAM:
  ```
 /*
-Program to implement a Parameterized Constructor Using Java
+Program to implement a Data Hiding & Encapsulation using Java
 Developed by: PRADEEP E
-RegisterNumber: 212223230149
+RegisterNumber:  212223230149
 */
 ```
 
 ## Sourcecode.java:
 
 ```
-class Student {
-String name;
-String dept;
-Student(String n,String d)
-{
-    this.name=n;
-    this.dept=d;
+import java.util.Scanner;
+
+class Person {
+    private int age;
+
+    public void setAge(int age) {
+        this.age = age;
+    }
+
+    public int getAge() {
+        return age;
+    }
 }
-public void getName(){
-    System.out.println(name);
-}
-public void getDept(){
-    System.out.println(dept);
-}
-}
-public class Sample{
-    public static void main(String[] args){
-        Student obj=new Student("Antony","AIML");
-        obj.getName();
-        obj.getDept();
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        Person p = new Person();
+
+        int inputAge = scanner.nextInt();
+        p.setAge(inputAge);
+
+        System.out.println("My age is " + p.getAge());
+        scanner.close();
     }
 }
 ```
 
-
-
-
-                                                            
 ## OUTPUT:
 
-<img width="521" alt="Image" src="https://github.com/user-attachments/assets/355a1bb0-9995-4a37-8a79-c9930975fb24" />
+![image](https://github.com/user-attachments/assets/781fdc29-385a-4a25-bdb3-72d4c304f256)
+
+
+
 
 ## RESULT:
-Thus, the  java program was successfully demonstrates the use of a parameterized constructor to initialize class fields.
-
- 
-
-
+Thus , the  java program to display name and location of the employee and use the encapsulation concepts executed successfully.
